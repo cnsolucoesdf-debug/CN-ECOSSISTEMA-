@@ -1,0 +1,25 @@
+# Credenciais — nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Diretórios de trabalho criados pelo install.py
+cn_ecossistema/dados/
+cn_ecossistema/logs/
+cn_ecossistema/saida/
+
+# Supabase local
+cn_ecossistema/supabase/.temp/
+cn_ecossistema/supabase/.branches/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
