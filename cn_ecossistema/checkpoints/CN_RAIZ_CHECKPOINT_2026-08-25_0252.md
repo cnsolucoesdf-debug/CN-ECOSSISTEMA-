@@ -24,6 +24,18 @@
 
 - Commit governanca: `fac39df67db380cd1068c5c547b557eb81f9b1fe`
 - Commit handoff: `cec6056ccffcbd316d238f8f63e5d6b694ec744e`
+- PR: `#1`, draft, sem merge.
+
+## Artefatos externos desta passagem
+
+Os artefatos abaixo foram gerados fora do repositorio publico e nao devem receber upload automatico para o GitHub:
+
+- PDF: `CN_RAIZ_MANDRACK_OS_CHECKPOINT_2026-08-25.pdf`
+  - SHA-256: `95f3e4d19274307a6c634a94a0f54a1d241602ffb1f890dfa733c5eb6ddaef9c`
+- PDF criptografado: `CN_RAIZ_MANDRACK_OS_CHECKPOINT_2026-08-25_ENCRYPTED.pdf`
+  - SHA-256: `1cb1456264a83086f0d4a1e1b45a1029edd0f47e17222becd94451368b43f53d`
+
+A senha do artefato criptografado nao deve ser versionada nem registrada em logs/repo. Deve ser entregue somente pelo canal privado autorizado ao Master.
 
 ## Seguranca
 
